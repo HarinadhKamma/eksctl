@@ -6,5 +6,5 @@ metadata:
 managedNodeGroups:
   - name: roboshop-dev
     instancetypes: ["t3.medium"] # At least one instance type should be specified
-    desiredCapacity: 2 # By default this value is 3 
+    desiredCapacity: 1 # By default this value is 3 
     spot: true
